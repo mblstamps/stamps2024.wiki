@@ -17,7 +17,7 @@ We will be using Slack for communication during the course. You should have rece
 
 ## Before the course
 
-You will need to bring a laptop to actively participate in this course. Please see [here](pre-workshop-computer-info) for information on computer requirements and how to get onto the MBL wifi network. 
+You will need to bring a laptop to actively participate in this course. The MBL Wifi supports both eduroam and MBL Guest access (name: `mblguest`; password: `mblguest`).
 
 ## Accessing our cloud computers
 
