@@ -83,8 +83,8 @@ Date | Theme | Morning (9am-noon) | Arvo (2-5pm) | Evening (7pm+) | Notes
 -- | -- | -- | -- | -- | --
 Wed 7/17 |   | - | - | reception & scavenger hunt (MBL Club) |  
 Th 7/18 | intro | welcome; norms; sequencing intro! | topics/techniques (Titus); stats primer (Amy) | choose your own (R) adventure | -
-Fri 7/19 | basics 16S | ASVs | ASVs/phyloseq | open lab: Ben | -
-Sat 7/20 | basics 16S; shotgun | intro metagenomics | contamination | open lab: Ben, Titus | -
+Fri 7/19 | basics 16S | ASVs | ASVs/phyloseq | open lab | -
+Sat 7/20 | basics 16S; shotgun | intro metagenomics | contamination | open lab | -
 Sun 7/21 |   | - | - | - |  
 Mon 7/22 | shotgun | Metagenomics | Dude, what's in my shotgun data? | open lab: unix  | -
 Tue 7/23 | shotgun | metagenomics + data integration | More metagenomics + data integration | open lab | -
