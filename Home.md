@@ -79,18 +79,18 @@ There will be 20-minute breaks in the middle of each 3-hour block 👍
 - Afternoon session break will be 3:30–3:50
 - Evening break (if we're all together) will be 8:30-8:50
 
-Date | Theme | Morning | Arvo | Evening (CH) | Evening (Bay)
+Date | Theme | Morning (9am-noon) | Arvo (2-5pm) | Evening (7pm+) | Notes
 -- | -- | -- | -- | -- | --
 Wed 7/17 |   | - | - | reception & scavenger hunt (MBL Club) |  
-Th 7/18 | intro | welcome; norms; sequencing intro! | topics/techniques activity (Titus), stats primer (Amy) | hands-on R work (Amy coord -- Sarah, Maria, Shirley) | -
-Fri 7/19 | basics 16S | ASVs (Ben) | ASVs/phyloseq (Ben) | open lab: Ben | not available
-Sat 7/20 | basics 16S; shotgun | intro metagenomics (Titus) | contamination (Ben) | open lab: Ben, Titus | -
+Th 7/18 | intro | welcome; norms; sequencing intro! | topics/techniques (Titus); stats primer (Amy) | choose your own (R) adventure | -
+Fri 7/19 | basics 16S | ASVs | ASVs/phyloseq | open lab: Ben | -
+Sat 7/20 | basics 16S; shotgun | intro metagenomics | contamination | open lab: Ben, Titus | -
 Sun 7/21 |   | - | - | - |  
-Mon 7/22 | shotgun | Metagenomics (Todd) | Dude, what's in my shotgun data? (Titus) | open lab: unix (mike, titus) | -
-Tue 7/23 | shotgun | metagenomics + data integration (Curtis) | More metagenomics + data integration (Curtis) | open lab: Curtis | -
-Wed 7/24 | stats | stats (Amy et al) | stats (Amy et al) | open lab: Amy | -
-Th 7/25 | adv | experimental design (Amy et al) | misc topics (Todd, Mike) | open lab: Todd & Mike | -
-Fri 7/26 | adv | review (Mike); summarize approaches (group work) | TBD | graduation + party! | -
+Mon 7/22 | shotgun | Metagenomics | Dude, what's in my shotgun data? | open lab: unix  | -
+Tue 7/23 | shotgun | metagenomics + data integration | More metagenomics + data integration | open lab | -
+Wed 7/24 | stats | stats | stats | open lab | -
+Th 7/25 | adv | experimental design | TBD | open lab | -
+Fri 7/26 | adv | review & summary | TBD | graduation + party! | -
 Sat 7/27 |   | goodbye! | - | - | -
 
 
