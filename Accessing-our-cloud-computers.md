@@ -15,8 +15,8 @@ You could consider copying the links for your name below to somewhere on your co
 
 | Name | JupyterLab link | RStudio link | IP |
 | ---- | --------------- | ------------ | -- |
-| Abhaya Wickramasinghe Gunawardene, Alex| [JupyterLab](http://149.165.155.138:8000) | [RStudio](http://149.165.155.138:8787) | 149.165.155.138 |
-| Abrahamson, James Britt (Britt)| [JupyterLab](http://149.165.152.227:8000) | [RStudio](http://149.165.152.227:8787) | 149.165.152.227 |
+| Abhaya Wickramasinghe Gunawardene, Alex| [JupyterLab](http://149.165.175.143:8000) | [RStudio](http://149.165.175.143:8787) | 149.165.175.143 |
+| Abrahamson, James Britt (Britt)| [JupyterLab](http://149.165.168.39:8000) | [RStudio](http://149.165.168.39:8787) | 149.165.168.39 |
 | Adams, Alexis M| [JupyterLab](http://149.165.171.186:8000) | [RStudio](http://149.165.171.186:8787) | 149.165.171.186 |
 | Akhmetova, Assel| [JupyterLab](http://149.165.168.244:8000) | [RStudio](http://149.165.168.244:8787) | 149.165.168.244 |
 | Berglund, Mattea| [JupyterLab](http://149.165.173.101:8000) | [RStudio](http://149.165.173.101:8787) | 149.165.173.101 |
