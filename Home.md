@@ -21,7 +21,7 @@ You will need to bring a laptop to actively participate in this course. The MBL 
 
 ## Accessing our cloud computers
 
-The Web page locations for our cloud computers will be posted here shortly.
+The page with links to our cloud computers can be found [**here**](accessing-our-cloud-computers).
 
 ## General Course Information
 
