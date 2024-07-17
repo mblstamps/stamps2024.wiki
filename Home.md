@@ -79,7 +79,7 @@ There will be 20-minute breaks in the middle of each 3-hour block 👍
 - Afternoon session break will be 3:30–3:50
 - Evening break (if we're all together) will be 8:30-8:50
 
-**Meal times**
+**Meal times**  
 Daily dining hall sessions in the Swope Cafeteria:
 - **Breakfast**: 7:30am – 9:30am
 - **Lunch**: 11:30am – 1:30pm
