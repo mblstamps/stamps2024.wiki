@@ -116,7 +116,7 @@ Sat 7/27 |   | goodbye! | - | - | -
 |:-------------:|:-------------:|
 | 9am - noon | Welcome Orientation! - Amy and Titus|
 | 2pm - 5pm |   |
-| 7pm - 9pm | Intro to R!  |
+| 7pm - 9pm | Intro to R! - María, Shirley, and Sarah  |
 
 #### <a name="19"></a> Friday, 19 July
 
