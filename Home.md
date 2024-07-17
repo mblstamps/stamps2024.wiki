@@ -87,7 +87,7 @@ Daily dining hall sessions in the Swope Cafeteria:
 
 Date | Theme | Morning (9am-noon) | Arvo (2-5pm) | Evening (7pm+) | Notes
 -- | -- | -- | -- | -- | --
-Wed 7/17 |   | - | - | reception & scavenger hunt (MBL Club; 100 Water St., park side entrance) |  
+Wed 7/17 |   | - | - | reception & scavenger hunt (MBL Club; 100 Water St., park side entrance, [map here](https://github.com/mblstamps/stamps2024/blob/main/images/MBL-club-location.png)) |  
 Th 7/18 | intro | welcome; norms; sequencing intro! | topics/techniques (Titus); stats primer (Amy) | choose your own (R) adventure | -
 Fri 7/19 | basics 16S | ASVs | ASVs/phyloseq | open lab | -
 Sat 7/20 | basics 16S; shotgun | intro metagenomics | contamination | open lab | -
@@ -108,7 +108,7 @@ Sat 7/27 |   | goodbye! | - | - | -
 |:-------------:|:-------------:|
 | All day | **Arrival day!**  |  
 | 5 - 7 pm | Dinner in Swope (Swope is our regular meal location, and dinner hours are 5:00-7:30pm)
-| 7 - 9 pm | Evening welcome reception at MBL Club (100 Water St., park side entrance) + activities |
+| 7 - 9 pm | Evening welcome reception at MBL Club (100 Water St., park side entrance, [map here](https://github.com/mblstamps/stamps2024/blob/main/images/MBL-club-location.png)) + activities |
 
 #### <a name="18"></a> Thursday, 18 July
 
