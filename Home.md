@@ -114,8 +114,8 @@ Sat 7/27 |   | goodbye! | - | - | -
 
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9am - noon | [Welcome and Orientation!](https://github.com/mblstamps/stamps2024/blob/main/Day1/orientation-2024.pdf) - Amy and Titus|
-| 2pm - 5pm |   |
+| 9am - noon | [Welcome to STAMPS!](https://github.com/mblstamps/stamps2024/blob/main/Day1/orientation-2024.pdf) - Amy and Titus   \ Welcome to MBL - Linda Hyman \ Introduction to sequencing - Ben |
+| 2pm - 5pm | Activity - Titus \ Stats primer - Amy  |
 | 7pm - 9pm | Intro to R! - María, Shirley, and Sarah  |
 
 #### <a name="19"></a> Friday, 19 July
