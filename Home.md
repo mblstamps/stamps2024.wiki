@@ -189,10 +189,4 @@ Activities to consider -
 
 #### <a name="27"></a> Saturday, 27 July
 
-| **Time**       | **Activity**        |
-|:-------------:|:-------------:|
-| 9am - noon |                  |
-| 2pm - 5pm |   |
-| 7pm - 9pm |   |
-
 Cleanup and farewells; hang out in Candle House and chat.
