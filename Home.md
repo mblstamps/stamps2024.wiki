@@ -127,15 +127,20 @@ Sat 7/27 |   | goodbye! | - | - | -
 | 7pm - 9pm |   |
 
 #### <a name="20"></a> Saturday, 20 July
-| 9am - noon |   |
+
+| **Time**       | **Activity**        |
+|:-------------:|:-------------:|
+| 9am - noon |                  |
 | 2pm - 5pm |   |
 | 7pm - 9pm |   |
 
 #### <a name="21"></a> Sunday, 21 July
-| 9am - noon |   |
+
+| **Time**       | **Activity**        |
+|:-------------:|:-------------:|
+| 9am - noon |                  |
 | 2pm - 5pm |   |
 | 7pm - 9pm |   |
-
 No course activities!!
 
 Activities to consider -
@@ -144,32 +149,49 @@ Activities to consider -
 - Go to Martha's Vineyard on a ferry!
 
 #### <a name="22"></a> Monday, 22 July
-| 9am - noon |   |
+
+| **Time**       | **Activity**        |
+|:-------------:|:-------------:|
+| 9am - noon |                  |
 | 2pm - 5pm |   |
 | 7pm - 9pm |   |
 
 #### <a name="23"></a> Tuesday, 23 July
-| 9am - noon |   |
+
+| **Time**       | **Activity**        |
+|:-------------:|:-------------:|
+| 9am - noon |                  |
 | 2pm - 5pm |   |
 | 7pm - 9pm |   |
 
 #### <a name="24"></a> Wednesday, 24 July
-| 9am - noon |   |
+
+| **Time**       | **Activity**        |
+|:-------------:|:-------------:|
+| 9am - noon |                  |
 | 2pm - 5pm |   |
 | 7pm - 9pm |   |
-
 #### <a name="25"></a> Thursday, 25 July
-| 9am - noon |   |
+
+| **Time**       | **Activity**        |
+|:-------------:|:-------------:|
+| 9am - noon |                  |
 | 2pm - 5pm |   |
 | 7pm - 9pm |   |
 
 #### <a name="26"></a> Friday, 26 July
-| 9am - noon |   |
+
+| **Time**       | **Activity**        |
+|:-------------:|:-------------:|
+| 9am - noon |                  |
 | 2pm - 5pm |   |
 | 7pm - 9pm |   |
 
 #### <a name="27"></a> Saturday, 27 July
-| 9am - noon |   |
+
+| **Time**       | **Activity**        |
+|:-------------:|:-------------:|
+| 9am - noon |                  |
 | 2pm - 5pm |   |
 | 7pm - 9pm |   |
 
