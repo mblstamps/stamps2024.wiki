@@ -79,6 +79,12 @@ There will be 20-minute breaks in the middle of each 3-hour block 👍
 - Afternoon session break will be 3:30–3:50
 - Evening break (if we're all together) will be 8:30-8:50
 
+**Meal times**
+Daily dining hall sessions in the Swope Cafeteria:
+- **Breakfast**: 7:30am – 9:30am
+- **Lunch**: 11:30am – 1:30pm
+- **Dinner**: 5:00pm – 7:30pm
+
 Date | Theme | Morning (9am-noon) | Arvo (2-5pm) | Evening (7pm+) | Notes
 -- | -- | -- | -- | -- | --
 Wed 7/17 |   | - | - | reception & scavenger hunt (MBL Club) |  
@@ -101,8 +107,8 @@ Sat 7/27 |   | goodbye! | - | - | -
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
 | All day | **Arrival day!**  |  
-| 5 - 6 pm | Dinner in Swope (Swope is our regular meal location, and dinner hours are 5:00-7:30pm)
-| 6 - 9 pm | Evening welcome reception at MBL Club, + activities |
+| 5 - 7 pm | Dinner in Swope (Swope is our regular meal location, and dinner hours are 5:00-7:30pm)
+| 7 - 9 pm | Evening welcome reception at MBL Club, + activities |
 
 #### <a name="18"></a> Thursday, 18 July
 
