@@ -114,7 +114,7 @@ Sat 7/27 |   | goodbye! | - | - | -
 
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9am - noon | [Welcome Orientation!](https://github.com/mblstamps/stamps2024/blob/main/Day1/orientation-2024.pdf) - Amy and Titus|
+| 9am - noon | [Welcome and Orientation!](https://github.com/mblstamps/stamps2024/blob/main/Day1/orientation-2024.pdf) - Amy and Titus|
 | 2pm - 5pm |   |
 | 7pm - 9pm | Intro to R! - María, Shirley, and Sarah  |
 
