@@ -115,7 +115,7 @@ Sat 7/27 |   | goodbye! | - | - | -
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
 | 9am - noon | [Welcome to STAMPS!](https://github.com/mblstamps/stamps2024/blob/main/Day1/orientation-2024.pdf) - Amy and Titus <br /> Welcome to MBL - Linda Hyman <br /> [Introduction to microbiome sequencing](https://github.com/user-attachments/files/16283741/STAMPS24_Sequencing.pdf) - Ben  |
-| 2pm - 5pm | Activity - Titus  <br /> Stats primer - Amy  |
+| 2pm - 5pm | [Activity](https://hackmd.io/oKW7TgmxTFm0BZG1QST0fw?view) - Titus  <br /> Stats primer - Amy  |
 | 7pm - 9pm | [Intro to R!](https://github.com/mblstamps/stamps2024/tree/main/Day1/R-adventure-session) - María, Shirley, and Sarah  |
 
 #### <a name="19"></a> Friday, 19 July
