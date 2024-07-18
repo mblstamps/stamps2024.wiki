@@ -81,7 +81,9 @@ You could consider copying the links for your name below to somewhere on your co
 
 | Name | JupyterLab link | RStudio link | IP |
 | ---- | --------------- | ------------ | -- |
-
-149.165.153.178
-
-| Backup 6 | [JupyterLab](http://:8000) | [RStudio](http://:8787) |  |
+| Backup 7 | [JupyterLab](http://149.165.155.234:8000) | [RStudio](http://149.165.155.234:8787) | 149.165.155.234 |
+| Backup 8 | [JupyterLab](http://149.165.153.178:8000) | [RStudio](http://149.165.153.178:8787) | 149.165.153.178 |
+| Backup 9 | [JupyterLab](http://149.165.155.229:8000) | [RStudio](http://149.165.155.229:8787) | 149.165.155.229 |
+| Backup 10 | [JupyterLab](http://149.165.153.140:8000) | [RStudio](http://149.165.153.140:8787) | 149.165.153.140 |
+| Backup 11 | [JupyterLab](http://149.165.155.136:8000) | [RStudio](http://149.165.155.136:8787) | 149.165.155.136 |
+| Backup 12 | [JupyterLab](http://149.165.152.137:8000) | [RStudio](http://149.165.152.137:8787) | 149.165.152.137 |
