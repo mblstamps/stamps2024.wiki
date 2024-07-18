@@ -122,7 +122,8 @@ Sat 7/27 |   | goodbye! | - | - | -
 
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9am - noon |   |
+| 9am - noon | [Amplicon sequencing, OTUs and ASVs](https://github.com/user-attachments/files/16287853/STAMPS24_AmpliconsOTUsASVs.pdf) - Ben <br /> DADA2 workflow: [Slides and Rmarkdown](https://figshare.com/ndownloader/articles/20363616/versions/3) - Ben
+ |
 | 2pm - 5pm |   |
 | 7pm - 9pm |   |
 
