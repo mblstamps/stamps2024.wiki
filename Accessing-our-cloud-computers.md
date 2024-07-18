@@ -64,7 +64,7 @@ You could consider copying the links for your name below to somewhere on your co
 | Bry Moore| [JupyterLab](http://149.165.173.31:8000) | [RStudio](http://149.165.173.31:8787) | 149.165.173.31 |
 | Curtis Huttenhower| [JupyterLab](http://149.165.173.207:8000) | [RStudio](http://149.165.173.207:8787) | 149.165.173.207 |
 | Gina Vazquez| [JupyterLab](http://149.165.168.211:8000) | [RStudio](http://149.165.168.211:8787) | 149.165.168.211 |
-| Jorden Rabasco| [JupyterLab](http://149.165.172.191:8000) | [RStudio](http://149.165.172.191:8787) | 149.165.172.191 |
+| Jorden Rabasco| [JupyterLab](http://149.165.171.242:8000) | [RStudio](http://149.165.171.242:8787) | 149.165.171.242 |
 | Maria Valdez| [JupyterLab](http://149.165.175.155:8000) | [RStudio](http://149.165.175.155:8787) | 149.165.175.155 |
 | Mike Lee| [JupyterLab](http://149.165.170.83:8000) | [RStudio](http://149.165.170.83:8787) | 149.165.170.83 |
 | Mike Nute| [JupyterLab](http://149.165.174.116:8000) | [RStudio](http://149.165.174.116:8787) | 149.165.174.116 |
@@ -81,5 +81,4 @@ You could consider copying the links for your name below to somewhere on your co
 
 | Name | JupyterLab link | RStudio link | IP |
 | ---- | --------------- | ------------ | -- |
-| Backup 5 | [JupyterLab](http://149.165.171.242:8000) | [RStudio](http://149.165.171.242:8787) | 149.165.171.242 |
 | Backup 6 | [JupyterLab](http://149.165.174.152:8000) | [RStudio](http://149.165.174.152:8787) | 149.165.174.152 |
