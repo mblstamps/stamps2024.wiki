@@ -38,7 +38,7 @@ The page with links to our cloud computers can be found [**here**](accessing-our
 
 * Maria Valdez
 * Sarah Teichman
-* Bry Moore
+* Bryshal Moore
 * Shirley Mathur
 * Jorden Rabasco
 * Gina Vazquez
