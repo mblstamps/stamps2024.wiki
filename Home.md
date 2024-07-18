@@ -88,7 +88,7 @@ Daily dining hall sessions in the Swope Cafeteria:
 Date | Theme | Morning (9am-noon) | Arvo (2-5pm) | Evening (7pm+) | Notes
 -- | -- | -- | -- | -- | --
 Wed 7/17 |   | - | - | reception & scavenger hunt (MBL Club; 100 Water St., park side entrance, [map here](https://github.com/mblstamps/stamps2024/blob/main/images/MBL-club-location.png)) |  
-Th 7/18 | intro | welcome; norms; sequencing intro! | topics/techniques (Titus) ([link here] (https://hackmd.io/oKW7TgmxTFm0BZG1QST0fw?view)); stats primer (Amy) | choose your own (R) adventure | -
+Th 7/18 | intro | welcome; norms; sequencing intro! | topics/techniques (Titus) [link here](https://hackmd.io/oKW7TgmxTFm0BZG1QST0fw?view); stats primer (Amy) | choose your own (R) adventure | -
 Fri 7/19 | basics 16S | ASVs | ASVs/phyloseq | open lab | -
 Sat 7/20 | basics 16S; shotgun | intro metagenomics | contamination | open lab | -
 Sun 7/21 |   | - | - | - |  
