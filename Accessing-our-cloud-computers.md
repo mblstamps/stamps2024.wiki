@@ -20,14 +20,14 @@ You could consider copying the links for your name below to somewhere on your co
 | Adams, Alexis M| [JupyterLab](http://149.165.171.186:8000) | [RStudio](http://149.165.171.186:8787) | 149.165.171.186 |
 | Akhmetova, Assel| [JupyterLab](http://149.165.168.244:8000) | [RStudio](http://149.165.168.244:8787) | 149.165.168.244 |
 | Berglund, Mattea| [JupyterLab](http://149.165.173.101:8000) | [RStudio](http://149.165.173.101:8787) | 149.165.173.101 |
-| Blackburn-Desbiens, Penelope| [JupyterLab](http://149.165.168.90:8000) | [RStudio](http://149.165.168.90:8787) | 149.165.168.90 |
+| Blackburn-Desbiens, Penelope| [JupyterLab](http://149.165.170.189:8000) | [RStudio](http://149.165.170.189:8787) | 149.165.170.189 |
 | Bouzek, Drake| [JupyterLab](http://149.165.171.5:8000) | [RStudio](http://149.165.171.5:8787) | 149.165.171.5 |
 | Breister, Adam Michael| [JupyterLab](http://149.165.173.194:8000) | [RStudio](http://149.165.173.194:8787) | 149.165.173.194 |
 | Chaudry, Issac Ahmed| [JupyterLab](http://149.165.175.28:8000) | [RStudio](http://149.165.175.28:8787) | 149.165.175.28 |
 | Claudio-Soto, Noel Armando| [JupyterLab](http://149.165.175.208:8000) | [RStudio](http://149.165.175.208:8787) | 149.165.175.208 |
 | Doering, Christopher Ross| [JupyterLab](http://149.165.173.80:8000) | [RStudio](http://149.165.173.80:8787) | 149.165.173.80 |
 | Dong, Danyue| [JupyterLab](http://149.165.174.74:8000) | [RStudio](http://149.165.174.74:8787) | 149.165.174.74 |
-| Hallowell, Haley Anne| [JupyterLab](http://149.165.171.250:8000) | [RStudio](http://149.165.171.250:8787) | 149.165.171.250 |
+| Hallowell, Haley Anne| [JupyterLab](http://149.165.171.245:8000) | [RStudio](http://149.165.171.245:8787) | 149.165.171.245 |
 | Herrera Ossa, Giovanny Andres| [JupyterLab](http://149.165.175.211:8000) | [RStudio](http://149.165.175.211:8787) | 149.165.175.211 |
 | Jesudasen, Sirus Jonathan| [JupyterLab](http://149.165.170.138:8000) | [RStudio](http://149.165.170.138:8787) | 149.165.170.138 |
 | Kastner, Mallory| [JupyterLab](http://149.165.168.36:8000) | [RStudio](http://149.165.168.36:8787) | 149.165.168.36 |
@@ -81,8 +81,6 @@ You could consider copying the links for your name below to somewhere on your co
 
 | Name | JupyterLab link | RStudio link | IP |
 | ---- | --------------- | ------------ | -- |
-| Backup 1 | [JupyterLab](http://149.165.171.245:8000) | [RStudio](http://149.165.171.245:8787) | 149.165.171.245 |
-| Backup 2 | [JupyterLab](http://149.165.170.189:8000) | [RStudio](http://149.165.170.189:8787) | 149.165.170.189 |
 | Backup 3 | [JupyterLab](http://149.165.168.125:8000) | [RStudio](http://149.165.168.125:8787) | 149.165.168.125 |
 | Backup 4 | [JupyterLab](http://149.165.172.69:8000) | [RStudio](http://149.165.172.69:8787) | 149.165.172.69 |
 | Backup 5 | [JupyterLab](http://149.165.171.242:8000) | [RStudio](http://149.165.171.242:8787) | 149.165.171.242 |
