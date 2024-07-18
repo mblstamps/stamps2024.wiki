@@ -39,7 +39,7 @@ You could consider copying the links for your name below to somewhere on your co
 | Mishra, Shekhar| [JupyterLab](http://149.165.173.103:8000) | [RStudio](http://149.165.173.103:8787) | 149.165.173.103 |
 | Musselman, Lani| [JupyterLab](http://149.165.174.179:8000) | [RStudio](http://149.165.174.179:8787) | 149.165.174.179 |
 | Nedd, Kayla Amri| [JupyterLab](http://149.165.173.8:8000) | [RStudio](http://149.165.173.8:8787) | 149.165.173.8 |
-| Nouri-Aiin, Maryam| [JupyterLab](http://149.165.171.131:8000) | [RStudio](http://149.165.171.131:8787) | 149.165.171.131 |
+| Nouri-Aiin, Maryam| [JupyterLab](http://149.165.174.152:8000) | [RStudio](http://149.165.174.152:8787) | 149.165.174.152 |
 | Olguin, Ashley Nalani| [JupyterLab](http://149.165.174.164:8000) | [RStudio](http://149.165.174.164:8787) | 149.165.174.164 |
 | Peterson, Liam Farley| [JupyterLab](http://149.165.172.255:8000) | [RStudio](http://149.165.172.255:8787) | 149.165.172.255 |
 | Rice, Emma| [JupyterLab](http://149.165.172.160:8000) | [RStudio](http://149.165.172.160:8787) | 149.165.172.160 |
@@ -81,4 +81,7 @@ You could consider copying the links for your name below to somewhere on your co
 
 | Name | JupyterLab link | RStudio link | IP |
 | ---- | --------------- | ------------ | -- |
-| Backup 6 | [JupyterLab](http://149.165.174.152:8000) | [RStudio](http://149.165.174.152:8787) | 149.165.174.152 |
+
+149.165.153.178
+
+| Backup 6 | [JupyterLab](http://:8000) | [RStudio](http://:8787) |  |
