@@ -48,7 +48,7 @@ You could consider copying the links for your name below to somewhere on your co
 | Snelson, Matthew (Matt)| [JupyterLab](http://149.165.173.243:8000) | [RStudio](http://149.165.173.243:8787) | 149.165.173.243 |
 | Sung, Choa| [JupyterLab](http://149.165.168.14:8000) | [RStudio](http://149.165.168.14:8787) | 149.165.168.14 |
 | Taylor, Matthew Dylan (Dylan)| [JupyterLab](http://149.165.175.222:8000) | [RStudio](http://149.165.175.222:8787) | 149.165.175.222 |
-| Theophilus, Rufus| [JupyterLab](http://149.165.170.127:8000) | [RStudio](http://149.165.170.127:8787) | 149.165.170.127 |
+| Theophilus, Rufus| [JupyterLab](http://149.165.153.178:8000) | [RStudio](http://149.165.153.178:8787) | 149.165.153.178 |
 | Wang, Kai| [JupyterLab](http://149.165.169.159:8000) | [RStudio](http://149.165.169.159:8787) | 149.165.169.159 |
 | Yoshida, Takeshi| [JupyterLab](http://149.165.175.231:8000) | [RStudio](http://149.165.175.231:8787) | 149.165.175.231 |
 | Yu, Ning| [JupyterLab](http://149.165.169.193:8000) | [RStudio](http://149.165.169.193:8787) | 149.165.169.193 |
@@ -81,7 +81,6 @@ You could consider copying the links for your name below to somewhere on your co
 
 | Name | JupyterLab link | RStudio link | IP |
 | ---- | --------------- | ------------ | -- |
-| Backup 8 | [JupyterLab](http://149.165.153.178:8000) | [RStudio](http://149.165.153.178:8787) | 149.165.153.178 |
 | Backup 9 | [JupyterLab](http://149.165.155.229:8000) | [RStudio](http://149.165.155.229:8787) | 149.165.155.229 |
 | Backup 10 | [JupyterLab](http://149.165.153.140:8000) | [RStudio](http://149.165.153.140:8787) | 149.165.153.140 |
 | Backup 11 | [JupyterLab](http://149.165.155.136:8000) | [RStudio](http://149.165.155.136:8787) | 149.165.155.136 |
