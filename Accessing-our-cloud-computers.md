@@ -16,7 +16,7 @@ You could consider copying the links for your name below to somewhere on your co
 | Name | JupyterLab link | RStudio link | IP |
 | ---- | --------------- | ------------ | -- |
 | Abhaya Wickramasinghe Gunawardene, Alex| [JupyterLab](http://149.165.175.143:8000) | [RStudio](http://149.165.175.143:8787) | 149.165.175.143 |
-| Abrahamson, James Britt (Britt)| [JupyterLab](http://149.165.168.39:8000) | [RStudio](http://149.165.168.39:8787) | 149.165.168.39 |
+| Abrahamson, James Britt (Britt)| [JupyterLab](http://149.165.155.234:8000) | [RStudio](http://149.165.155.234:8787) | 149.165.155.234 |
 | Adams, Alexis M| [JupyterLab](http://149.165.171.186:8000) | [RStudio](http://149.165.171.186:8787) | 149.165.171.186 |
 | Akhmetova, Assel| [JupyterLab](http://149.165.168.244:8000) | [RStudio](http://149.165.168.244:8787) | 149.165.168.244 |
 | Berglund, Mattea| [JupyterLab](http://149.165.173.101:8000) | [RStudio](http://149.165.173.101:8787) | 149.165.173.101 |
@@ -81,7 +81,6 @@ You could consider copying the links for your name below to somewhere on your co
 
 | Name | JupyterLab link | RStudio link | IP |
 | ---- | --------------- | ------------ | -- |
-| Backup 7 | [JupyterLab](http://149.165.155.234:8000) | [RStudio](http://149.165.155.234:8787) | 149.165.155.234 |
 | Backup 8 | [JupyterLab](http://149.165.153.178:8000) | [RStudio](http://149.165.153.178:8787) | 149.165.153.178 |
 | Backup 9 | [JupyterLab](http://149.165.155.229:8000) | [RStudio](http://149.165.155.229:8787) | 149.165.155.229 |
 | Backup 10 | [JupyterLab](http://149.165.153.140:8000) | [RStudio](http://149.165.153.140:8787) | 149.165.153.140 |
