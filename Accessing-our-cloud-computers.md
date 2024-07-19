@@ -1,7 +1,6 @@
 # Accessing our cloud computers
 
 > **Be sure to carefully only use the links for your name.**   
-You could consider copying the links for your name below to somewhere on your computer so you don't have to come looking here every time.
 
 ---
 
