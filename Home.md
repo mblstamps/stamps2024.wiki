@@ -90,7 +90,7 @@ Date | Theme | Morning (9am-noon) | Arvo (2-5pm) | Evening (7pm+) | Notes
 Wed 7/17 |   | - | - | reception & scavenger hunt (MBL Club; 100 Water St., park side entrance, [map here](https://github.com/mblstamps/stamps2024/blob/main/images/MBL-club-location.png)) |  
 Th 7/18 | intro | welcome; norms; sequencing intro! | topics/techniques (Titus) [link here](https://hackmd.io/oKW7TgmxTFm0BZG1QST0fw?view); stats primer (Amy) | choose your own (R) adventure | -
 Fri 7/19 | basics 16S | ASVs | ASVs/phyloseq | open lab | -
-Sat 7/20 | basics 16S; shotgun [link here](https://github.com/mblstamps/stamps2024/tree/main/Saturday%20-%20Jul%2020/Morning%20Lectures) | intro metagenomics | contamination | open lab: [sourmash & k-mers](https://hackmd.io/9ORFRJGaTOiOdEAY-Aih2A?view) | -
+Sat 7/20 | shotgun; more 16s shotgun | intro metagenomics [lecture](https://github.com/mblstamps/stamps2024/blob/main/Saturday%20-%20Jul%2020/Morning%20Lectures/2024-stamps-lecture1.pdf) | contamination | open lab: [sourmash & k-mers](https://hackmd.io/9ORFRJGaTOiOdEAY-Aih2A?view) | -
 Sun 7/21 |   | - | - | - |  
 Mon 7/22 | shotgun | Metagenomics | Dude, what's in my shotgun data? | open lab: unix  | -
 Tue 7/23 | shotgun | metagenomics + data integration | More metagenomics + data integration | open lab | -
