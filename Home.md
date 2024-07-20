@@ -130,7 +130,7 @@ Sat 7/27 |   | goodbye! | - | - | -
 
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9am - noon |                  |
+| 9am - noon |      [Introduction to Metagenomics](https://github.com/mblstamps/stamps2024/tree/main/Saturday%20-%20Jul%2020/Morning%20Lectures) - Titus            |
 | 2pm - 5pm |   |
 | 7pm - 9pm |   |
 
