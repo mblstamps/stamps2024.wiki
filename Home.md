@@ -132,7 +132,7 @@ Sat 7/27 |   | goodbye! | - | - | -
 |:-------------:|:-------------:|
 | 9am - noon |      [Introduction to Metagenomics](https://github.com/mblstamps/stamps2024/tree/main/Saturday%20-%20Jul%2020/Morning%20Lectures) - Titus            |
 | 2pm - 5pm | [Contamination and decontam](https://github.com/user-attachments/files/16321805/STAMPS24_contamination.pdf) - Ben |
-| 7pm - 9pm |   |
+| 7pm - 9pm | Open lab - decontam; R; ASVs; [sourmash & k-mers](https://hackmd.io/9ORFRJGaTOiOdEAY-Aih2A?view)  |
 
 #### <a name="21"></a> Sunday, 21 July
 
