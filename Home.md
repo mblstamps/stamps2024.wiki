@@ -152,8 +152,8 @@ Activities to consider -
 
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9am - noon | Metagenomic Assembly. Slides [here](https://github.com/mblstamps/stamps2024/tree/main/Monday%20-%20July%2022/Morning%20Presentations) Tutorial [here](https://github.com/MGNute/stamps_2024_assembly_tutorial/blob/main/qc_assembly.md)                |
-| 2pm - 5pm | Metagenomics and k-mers. Slides [here](https://github.com/mblstamps/stamps2024/tree/main/Monday%20-%20July%2022/Afternoon)  |
+| 9am - noon | Metagenomic Assembly. Slides [here](https://github.com/mblstamps/stamps2024/tree/main/Monday%20-%20July%2022/Morning%20Presentations) Tutorial [here](https://github.com/MGNute/stamps_2024_assembly_tutorial/blob/main/qc_assembly.md) - Todd & Michael               |
+| 2pm - 5pm | Metagenomics and k-mers. Slides [here](https://github.com/mblstamps/stamps2024/tree/main/Monday%20-%20July%2022/Afternoon) - Titus <br /> Titus's Hands on Tutorial [link](https://hackmd.io/ucj--nCuTxmID_9ZXJchNw?view) |
 | 7pm - 9pm |  Bay Reading Room* |
 
 *Directions to Bay Reading Room (adjacent to Lillie 203):
