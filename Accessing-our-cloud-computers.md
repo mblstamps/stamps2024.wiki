@@ -37,7 +37,7 @@
 | Martynek, Marcelina| [JupyterLab](http://149.165.169.245:8000) | [RStudio](http://149.165.169.245:8787) | 149.165.169.245 |
 | Mishra, Shekhar| [JupyterLab](http://149.165.173.103:8000) | [RStudio](http://149.165.173.103:8787) | 149.165.173.103 |
 | Musselman, Lani| [JupyterLab](http://149.165.174.179:8000) | [RStudio](http://149.165.174.179:8787) | 149.165.174.179 |
-| Nedd, Kayla Amri| [JupyterLab](http://149.165.173.8:8000) | [RStudio](http://149.165.173.8:8787) | 149.165.173.8 |
+| Nedd, Kayla Amri| [JupyterLab](http://149.165.155.229:8000) | [RStudio](http://149.165.155.229:8787) | 149.165.155.229 |
 | Nouri-Aiin, Maryam| [JupyterLab](http://149.165.174.152:8000) | [RStudio](http://149.165.174.152:8787) | 149.165.174.152 |
 | Olguin, Ashley Nalani| [JupyterLab](http://149.165.174.164:8000) | [RStudio](http://149.165.174.164:8787) | 149.165.174.164 |
 | Peterson, Liam Farley| [JupyterLab](http://149.165.172.255:8000) | [RStudio](http://149.165.172.255:8787) | 149.165.172.255 |
@@ -81,7 +81,6 @@
 
 | Name | JupyterLab link | RStudio link | IP |
 | ---- | --------------- | ------------ | -- |
-| Backup 9 | [JupyterLab](http://149.165.155.229:8000) | [RStudio](http://149.165.155.229:8787) | 149.165.155.229 |
 | Backup 10 | [JupyterLab](http://149.165.153.140:8000) | [RStudio](http://149.165.153.140:8787) | 149.165.153.140 |
 | Backup 11 | [JupyterLab](http://149.165.155.136:8000) | [RStudio](http://149.165.155.136:8787) | 149.165.155.136 |
 | Backup 12 | [JupyterLab](http://149.165.152.137:8000) | [RStudio](http://149.165.152.137:8787) | 149.165.152.137 |
