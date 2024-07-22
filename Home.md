@@ -152,7 +152,7 @@ Activities to consider -
 
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9am - noon |                  |
+| 9am - noon | Slides [here](https://github.com/mblstamps/stamps2024/tree/main/Monday%20-%20July%2022/Morning%20Presentations) Tutorial [here](https://github.com/MGNute/stamps_2024_assembly_tutorial/blob/main/qc_assembly.md)                |
 | 2pm - 5pm |   |
 | 7pm - 9pm |   |
 
