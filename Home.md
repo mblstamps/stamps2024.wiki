@@ -136,14 +136,9 @@ Sat 7/27 |   | goodbye! | - | - | -
 
 #### <a name="21"></a> Sunday, 21 July
 
-| **Time**       | **Activity**        |
-|:-------------:|:-------------:|
-| 9am - noon |                  |
-| 2pm - 5pm |   |
-| 7pm - 9pm |   |
 No course activities!!
 
-Activities to consider -
+Relaxing activities to consider -
 - Go to Falmouth and explore main street, or go see a movie! (The Whoosh Trolley will take you there).
 - Rent a bike and go up the Shining Sea Bikeway!
 - Go to Martha's Vineyard on a ferry!
@@ -154,7 +149,7 @@ Activities to consider -
 |:-------------:|:-------------:|
 | 9am - noon | Metagenomic Assembly. Slides [here](https://github.com/mblstamps/stamps2024/tree/main/Monday%20-%20July%2022/Morning%20Presentations) Tutorial [here](https://github.com/MGNute/stamps_2024_assembly_tutorial/blob/main/qc_assembly.md) - Todd & Michael               |
 | 2pm - 5pm | Metagenomics and k-mers. Slides [here](https://github.com/mblstamps/stamps2024/tree/main/Monday%20-%20July%2022/Afternoon) - Titus <br /> Titus's Hands on Tutorial [link](https://hackmd.io/ucj--nCuTxmID_9ZXJchNw?view) |
-| 7pm - 9pm |  Bay Reading Room* |
+| 7pm - 9pm |  Bay Reading Room* - open lab: [unix](https://hackmd.io/9ORFRJGaTOiOdEAY-Aih2A?view#Appendix-1-UNIX-Command-Line); [conda](https://hackmd.io/9ORFRJGaTOiOdEAY-Aih2A?view#Appendix-2-Conda-tutorial); [taxonomic classification w sourmash](https://hackmd.io/9ORFRJGaTOiOdEAY-Aih2A?view#Generating-taxonomic-classifications-for-metagenomes-with-sourmash) |
 
 *Directions to Bay Reading Room (adjacent to Lillie 203):
 1. Go in the front door of Lillie (steps to left on MBL St as you come from Swope/Ebert), OR go in the back door of Lillie, by the water
