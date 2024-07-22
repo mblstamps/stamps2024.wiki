@@ -154,9 +154,9 @@ Activities to consider -
 |:-------------:|:-------------:|
 | 9am - noon | Metagenomic Assembly. Slides [here](https://github.com/mblstamps/stamps2024/tree/main/Monday%20-%20July%2022/Morning%20Presentations) Tutorial [here](https://github.com/MGNute/stamps_2024_assembly_tutorial/blob/main/qc_assembly.md)                |
 | 2pm - 5pm |   |
-| 7pm - 9pm |  Bay Reading Room^* (adjacent to Lillie 203);  |
+| 7pm - 9pm |  Bay Reading Room* (adjacent to Lillie 203);  |
 
-^*Directions to Bay Reading Room:
+*Directions to Bay Reading Room:
 - Go in the front door of Lillie (steps to left on MBL St as you come from Swope/Ebert), OR
 - Go in the back door of Lillie, by the water
 - Take the elevator up to floor 2/Library
