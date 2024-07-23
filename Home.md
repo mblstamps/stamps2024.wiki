@@ -160,7 +160,7 @@ Relaxing activities to consider -
 
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9am - noon |                  |
+| 9am - noon | bioBakery with Curtis. [Slides](https://docs.google.com/spreadsheets/d/1VuYEf8fYQ5R-Y8M0pv6mg9j_FUCnzl5gE76WqiW0r5s/edit?gid=0#gid=0)                 |
 | 2pm - 5pm |   |
 | 7pm - 9pm |   |
 
