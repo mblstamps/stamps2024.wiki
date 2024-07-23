@@ -162,7 +162,7 @@ Schedule for the day [here](https://docs.google.com/spreadsheets/d/1VuYEf8fYQ5R-
 
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9am - noon | bioBakery with Curtis. [Slides](https://docs.google.com/spreadsheets/d/1VuYEf8fYQ5R-Y8M0pv6mg9j_FUCnzl5gE76WqiW0r5s/edit?gid=0#gid=0)                 |
+| 9am - noon | bioBakery with Curtis. [Slides](https://www.dropbox.com/scl/fi/khnyrg72l0vfjskuxy3dn/presentation_stamps-01-intro_2024-07-22.pdf?rlkey=io04bje57bg4oms5aah6ex44m&e=1&dl=0)                 |
 | 2pm - 5pm |   |
 | 7pm - 9pm |   |
 
