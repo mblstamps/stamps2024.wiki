@@ -158,7 +158,7 @@ Relaxing activities to consider -
 
 #### <a name="23"></a> Tuesday, 23 July
 
-Schedule for the data [here](https://docs.google.com/spreadsheets/d/1VuYEf8fYQ5R-Y8M0pv6mg9j_FUCnzl5gE76WqiW0r5s/edit?gid=0#gid=0)
+Schedule for the day [here](https://docs.google.com/spreadsheets/d/1VuYEf8fYQ5R-Y8M0pv6mg9j_FUCnzl5gE76WqiW0r5s/edit?gid=0#gid=0)
 
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
