@@ -170,8 +170,8 @@ Schedule for the day [here](https://docs.google.com/spreadsheets/d/1VuYEf8fYQ5R-
 
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9am - noon | [Lecture](https://github.com/mblstamps/stamps2024/blob/main/Wednesday%20-%20July%2024/Lectures/1-foundations-2024-posted.pdf)                 |
-| 2pm - 5pm | [Lecture](https://github.com/mblstamps/stamps2024/blob/main/Wednesday%20-%20July%2024/Lectures/2-abundance-2024.pdf) <br /> [labs](https://github.com/mblstamps/stamps2024/wiki/Statistics-Labs)  |
+| 9am - noon | Statistics Foundations [Lecture](https://github.com/mblstamps/stamps2024/blob/main/Wednesday%20-%20July%2024/Lectures/1-foundations-2024-posted.pdf) - Statistical Diversity Lab                 |
+| 2pm - 5pm | Modeling microbial abundances [Lecture](https://github.com/mblstamps/stamps2024/blob/main/Wednesday%20-%20July%2024/Lectures/2-abundance-2024.pdf) - Statistical Diversity Lab <br /> [labs](https://github.com/mblstamps/stamps2024/wiki/Statistics-Labs)  |
 | 7pm - 9pm | [activities](https://github.com/mblstamps/stamps2024/tree/main/Wednesday%20-%20July%2024/Activities)  |
 #### <a name="25"></a> Thursday, 25 July
 
