@@ -32,7 +32,7 @@ The page with links to our cloud computers can be found [**here**](accessing-our
 * [Ben Callahan](https://callahanlab.cvm.ncsu.edu/), North Carolina State University
 * [Curtis Huttenhower](http://huttenhower.sph.harvard.edu/), Harvard School of Public Health
 * [Mike Lee](https://astrobiomike.github.io/research/), NASA Ames Research Center
-* [Todd Treangen](https://profiles.rice.edu/faculty/todd-treangen), Rice
+* [Todd Treangen](https://profiles.rice.edu/faculty/todd-treangen), Rice University
 
 ### Workshop TAs
 
