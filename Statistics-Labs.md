@@ -10,5 +10,5 @@ download.file("https://raw.githubusercontent.com/statdivlab/stamps2024/main/stat
 `radEmu` lab: <br>
 
 ```
-download.file("https://raw.githubusercontent.com/statdivlab/stamps202r/main/stats-labs/differential-abundance/radEmu_lab.Rmd", "radEmu_lab.Rmd")
+download.file("https://raw.githubusercontent.com/statdivlab/stamps2024/main/stats-labs/differential-abundance/radEmu_lab.Rmd", "radEmu_lab.Rmd")
 ```
