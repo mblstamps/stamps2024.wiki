@@ -171,7 +171,7 @@ Schedule for the day [here](https://docs.google.com/spreadsheets/d/1VuYEf8fYQ5R-
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
 | 9am - noon |                  |
-| 2pm - 5pm |   |labs](https://github.com/mblstamps/stamps2024/wiki/Statistics-Labs)
+| 2pm - 5pm |   |[labs](https://github.com/mblstamps/stamps2024/wiki/Statistics-Labs)
 | 7pm - 9pm |   |
 #### <a name="25"></a> Thursday, 25 July
 
