@@ -96,7 +96,7 @@ Mon 7/22 | shotgun [presentation here](https://github.com/mblstamps/stamps2024/t
 Tue 7/23 | shotgun [Slides](https://www.dropbox.com/scl/fi/khnyrg72l0vfjskuxy3dn/presentation_stamps-01-intro_2024-07-22.pdf?rlkey=io04bje57bg4oms5aah6ex44m&dl=0) | metagenomics + data integration. [Slides 1](https://www.dropbox.com/scl/fi/dj9pp5rkkbxevpdyvayic/presentation_stamps-02-anpan_2024-07-22.pdf?rlkey=ivipqvkstccewetzs3sxmcext&dl=0) [Slides 2](https://www.dropbox.com/scl/fi/d0vspake6ikv84338gksq/presentation_stamps-03-maaslin_2024-07-22.pdf?rlkey=sdxwauk57t8g85k0f2g7k6efp&dl=0)  | More metagenomics + data integration. [Slides](https://www.dropbox.com/scl/fi/yd1scweaafu3n3ncfj6on/presentation_stamps-04-mtx_2024-07-22.pdf?rlkey=0vs9ptsu49tfnm671kwil58qc&dl=0) | open lab. Find [here](https://github.com/biobakery/biobakery/wiki/MTX-model-3) | -
 Wed 7/24 | stats! Slides [here](https://github.com/mblstamps/stamps2024/blob/main/Wednesday%20-%20July%2024/Lectures/1-foundations-2024-posted.pdf) | stats | stats | open lab [activities](https://github.com/mblstamps/stamps2024/tree/main/Wednesday%20-%20July%2024/Activities) | -
 Th 7/25 | adv | strains. [Slides](https://github.com/mblstamps/stamps2024/tree/main/Thursday%20-%20July%2025/Morning%20session) | diversity and experimental design | open lab | -
-Fri 7/26 | adv | review & summary | TBD | graduation + party! | -
+Fri 7/26 | adv | review & summary | open lab | graduation + party! | -
 Sat 7/27 |   | goodbye! | - | - | -
 
 
@@ -186,9 +186,11 @@ Schedule for the day [here](https://docs.google.com/spreadsheets/d/1VuYEf8fYQ5R-
 
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9am - noon |                  |
-| 2pm - 5pm |   |
-| 7pm - 9pm |   |
+| 9am - noon | course summary & small group activities |
+| 1:30pm - 2:30pm | MRC and library visits |
+| 2:30pm - 5pm |  open lab (Candle House) |
+| 6pm |  graduation (quad tent) |
+| 7pm | end of course party! (quad tent)|
 
 #### <a name="27"></a> Saturday, 27 July
 
