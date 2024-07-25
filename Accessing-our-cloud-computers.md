@@ -15,7 +15,7 @@
 | Name | JupyterLab link | RStudio link | IP |
 | ---- | --------------- | ------------ | -- |
 | Abhaya Wickramasinghe Gunawardene, Alex| [JupyterLab](http://149.165.175.143:8000) | [RStudio](http://149.165.175.143:8787) | 149.165.175.143 |
-| Abrahamson, James Britt (Britt)| [JupyterLab](http://149.165.155.234:8000) | [RStudio](http://149.165.155.234:8787) | 149.165.155.234 |
+| Abrahamson, James Britt (Britt)| [JupyterLab](http://149.165.154.108:8000) | [RStudio](http://149.165.154.108:8787) | 149.165.154.108 |
 | Adams, Alexis M| [JupyterLab](http://149.165.171.186:8000) | [RStudio](http://149.165.171.186:8787) | 149.165.171.186 |
 | Akhmetova, Assel| [JupyterLab](http://149.165.168.244:8000) | [RStudio](http://149.165.168.244:8787) | 149.165.168.244 |
 | Berglund, Mattea| [JupyterLab](http://149.165.173.101:8000) | [RStudio](http://149.165.173.101:8787) | 149.165.173.101 |
@@ -85,6 +85,5 @@
 | Backup 11 | [JupyterLab](http://149.165.155.136:8000) | [RStudio](http://149.165.155.136:8787) | 149.165.155.136 |
 | Backup 12 | [JupyterLab](http://149.165.152.137:8000) | [RStudio](http://149.165.152.137:8787) | 149.165.152.137 |
 | Backup 13 | [JupyterLab](http://149.165.152.109:8000) | [RStudio](http://149.165.152.109:8787) | 149.165.152.109 |
-| Backup 14 | [JupyterLab](http://149.165.154.108:8000) | [RStudio](http://149.165.154.108:8787) | 149.165.154.108 |
 
 
