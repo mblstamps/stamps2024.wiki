@@ -187,7 +187,8 @@ Schedule for the day [here](https://docs.google.com/spreadsheets/d/1VuYEf8fYQ5R-
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
 | 9am - noon | course summary & small group activities |
-| 1:30pm - 2:30pm | MRC tour and library visits |
+| 1pm | library visit (lillie lobby) |
+| 1:30pm - 2:30pm | MRC tour |
 | 2:30pm - 5pm |  open lab (Candle House) |
 | 6pm |  graduation (quad tent) |
 | 7pm | end of course party! (quad tent)|
