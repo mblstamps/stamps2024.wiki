@@ -95,7 +95,7 @@ Sun 7/21 |   | - | - | - |  
 Mon 7/22 | shotgun [presentation here](https://github.com/mblstamps/stamps2024/tree/main/Monday%20-%20July%2022/Morning%20Presentations) | Metagenomics II - Slides [here](https://github.com/mblstamps/stamps2024/tree/main/Monday%20-%20July%2022/Afternoon) - Titus <br /> Brief Hands on Tutorial [link](https://hackmd.io/ucj--nCuTxmID_9ZXJchNw?view)  | Dude, what's in my shotgun data? | open lab: [unix](https://hackmd.io/9ORFRJGaTOiOdEAY-Aih2A?view#Appendix-1-UNIX-Command-Line); [conda](https://hackmd.io/9ORFRJGaTOiOdEAY-Aih2A?view#Appendix-2-Conda-tutorial); [taxonomic classification w sourmash](https://hackmd.io/9ORFRJGaTOiOdEAY-Aih2A?view#Generating-taxonomic-classifications-for-metagenomes-with-sourmash); [sourmash+phyloseq for taxonomy](https://hackmd.io/aYV5HvqNRK63WDzB2ABOYw?view) | -
 Tue 7/23 | shotgun [Slides](https://www.dropbox.com/scl/fi/khnyrg72l0vfjskuxy3dn/presentation_stamps-01-intro_2024-07-22.pdf?rlkey=io04bje57bg4oms5aah6ex44m&dl=0) | metagenomics + data integration. [Slides 1](https://www.dropbox.com/scl/fi/dj9pp5rkkbxevpdyvayic/presentation_stamps-02-anpan_2024-07-22.pdf?rlkey=ivipqvkstccewetzs3sxmcext&dl=0) [Slides 2](https://www.dropbox.com/scl/fi/d0vspake6ikv84338gksq/presentation_stamps-03-maaslin_2024-07-22.pdf?rlkey=sdxwauk57t8g85k0f2g7k6efp&dl=0)  | More metagenomics + data integration. [Slides](https://www.dropbox.com/scl/fi/yd1scweaafu3n3ncfj6on/presentation_stamps-04-mtx_2024-07-22.pdf?rlkey=0vs9ptsu49tfnm671kwil58qc&dl=0) | open lab. Find [here](https://github.com/biobakery/biobakery/wiki/MTX-model-3) | -
 Wed 7/24 | stats! Slides [here](https://github.com/mblstamps/stamps2024/blob/main/Wednesday%20-%20July%2024/Lectures/1-foundations-2024-posted.pdf) | stats | stats | open lab [activities](https://github.com/mblstamps/stamps2024/tree/main/Wednesday%20-%20July%2024/Activities) | -
-Th 7/25 | adv | TBD | experimental design | open lab | -
+Th 7/25 | adv | TBD | diversity and experimental design | open lab | -
 Fri 7/26 | adv | review & summary | TBD | graduation + party! | -
 Sat 7/27 |   | goodbye! | - | - | -
 
@@ -179,7 +179,7 @@ Schedule for the day [here](https://docs.google.com/spreadsheets/d/1VuYEf8fYQ5R-
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
 | 9am - noon |                  |
-| 2pm - 5pm |   |
+| 2pm - 5pm | diversity and experimental design   |
 | 7pm - 9pm |   |
 
 #### <a name="26"></a> Friday, 26 July
