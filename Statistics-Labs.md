@@ -15,7 +15,7 @@ download.file("https://raw.githubusercontent.com/statdivlab/stamps2024/main/stat
 ```
 download.file("https://raw.githubusercontent.com/statdivlab/stamps2024/main/stats-labs/differential-abundance/radEmu_lab.Rmd", "radEmu_lab.Rmd")
 ```
-`radEmu` lab key: <br>
+`radEmu` lab solutions: <br>
 ```
 download.file("https://raw.githubusercontent.com/statdivlab/stamps2024/main/stats-labs/differential-abundance/radEmu_lab_key.Rmd", "radEmu_lab_key.Rmd")
 ```
