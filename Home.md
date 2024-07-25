@@ -179,7 +179,7 @@ Schedule for the day [here](https://docs.google.com/spreadsheets/d/1VuYEf8fYQ5R-
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
 | 9am - noon | strains  [Slides](https://github.com/mblstamps/stamps2024/tree/main/Thursday%20-%20July%2025/Morning%20session)                |
-| 2pm - 5pm | diversity and experimental design   |
+| 2pm - 5pm | Statistical Miscellanea |
 | 7pm - 9pm |   |
 
 #### <a name="26"></a> Friday, 26 July
